@@ -1,4 +1,4 @@
-# This instruction is to increase GWELLS PostgreSQL store space from 1GiB to 5GiB
+## This instruction is to increase GWELLS PostgreSQL store space from 1GiB to 5GiB
 
 current configuration:
 
