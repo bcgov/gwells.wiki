@@ -26,13 +26,13 @@ Postgresql deployment configuration:
 **Step1:** send out the notification to end user if necessary  
 
 **Step2:** backup current database  
-    Use oc command login OpehShift  
+    Use oc command to login OpenShift  
     Switch to project moe-gwells-<environment name>  
     Run command 'oc get pods' to get all pods and find the active PostgreSQL pod, it should be named like postgresql-42-t01rv  
     Run command 'oc rsync <pod name>:/var/lib/pgsql/data <local directory>. This command should copy everything under /var/lib/pgsql/data to local directory  
-    Run command 'oc rsh <pod name>' to rsh to the pod and verify if the data has been all copied to load directory, especially the hidden files.  
+    Run command 'oc rsh <pod name>' to rsh to the pod and verify if the data has been all copied to load directory, especially the hidden files if there are any.  
 
-**Step3:** create a new storage postgresql2 for 5GiB  
+**Step3:** create a new 5GiB storage named as postgresql2  
 
     postgresql2:  Bound to volume <new storage name>	5GiB			  
 
