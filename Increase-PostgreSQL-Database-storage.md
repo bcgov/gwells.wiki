@@ -30,11 +30,11 @@ Postgresql deployment configuration:
     Run command 'oc rsync <pod name>:/var/lib/pgsql/data <local directory>. This command should copy everything under /var/lib/pgsql/data to local directory  
     Run command 'oc rsh <pod name>' to rsh to the pod and verify if the data has been all copied to load directory, especially the hidden files.  
 
-**Step3**. create a new storage for 5GiB  
+**Step3:** create a new storage for 5GiB  
 
     postgresql2:  Bound to volume <new storage name>	5GiB			  
 
-**Step4**. update postgresql deployment configuration to mount current storage claim to postgresql-data-old and mount new storage claim to postgresql-data:
+**Step4:** update postgresql deployment configuration to mount current storage claim to postgresql-data-old and mount new storage claim to postgresql-data:
 ````
     spec:
 	template:
@@ -53,11 +53,11 @@ Postgresql deployment configuration:
 			- name: postgresql-data-old
 			  mountPath: /var/lib/pgsql/data-old
 ````
-**Step5**: verify if a new deployment for postgresql has happened, manually trigger one if not  
+**Step5:** verify if a new deployment for postgresql has happened, manually trigger one if not  
 
-**Step6**: login to pod and copy data under /var/lib/pgsql/data-old	to /var/lib/pgsql/data		 	 
+**Step6:** login to pod and copy data under /var/lib/pgsql/data-old	to /var/lib/pgsql/data		 	 
 
-**Step7**: update postgresql deployment configuration to remove postgresql-data-old:  
+**Step7:** update postgresql deployment configuration to remove postgresql-data-old:  
 ````
     spec:
 	template:
@@ -71,9 +71,9 @@ Postgresql deployment configuration:
 			- name: postgresql-data
 			  mountPath: /var/lib/pgsql/data				
 ````
-**Step8**: verify if a new deployment for postgresql has happened, manually trigger one if not
+**Step8:** verify if a new deployment for postgresql has happened, manually trigger one if not
 
-**Step9**: verify if application works properly
+**Step9:** verify if application works properly
 
 ### Further consideration
 A site maintenance page may need to be displayed before we run the storage increase process.
