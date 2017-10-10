@@ -21,16 +21,16 @@ postgresql deployment configuration:
 ````			  
 
 ### Instructions to increase database storage
-**step1: send out the notification to end user if necessary**
+**step1:** send out the notification to end user if necessary  
 
-**step2: backup current database**
+**step2:** backup current database  
 Use oc command login OpehShift  
 Switch to project moe-gwells-<environment name>  
 Run command 'oc get pods' to get all pods and find the active PostgreSQL pod, it should be named like postgresql-42-t01rv  
 Run command 'oc rsync <pod name>:/var/lib/pgsql/data <local directory>. This command should copy everything under /var/lib/pgsql/data to local directory  
 Run command 'oc rsh <pod name>' to rsh to the pod and verify if the data has been all copied to load directory, especially the hidden files.  
 
-**step3**. create a new storage for 5GiB
+**step3**. create a new storage for 5GiB  
 
     postgresql2:  Bound to volume <new storage name>	5GiB			  
 
