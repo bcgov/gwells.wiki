@@ -2,9 +2,7 @@
 
 The current configuration is:  
 Storage:  
-postgresql:  Bound to volume app-pv-152-1g	1 GiB
-
-
+    postgresql:  Bound to volume app-pv-152-1g	1 GiB 
 postgresql deployment configuration:
 
 spec:
