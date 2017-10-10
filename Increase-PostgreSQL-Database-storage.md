@@ -25,7 +25,7 @@ Instructions to increase database storage:
 
 step1: create a new storage for 5GiB
 
-    postgresql2:  Bound to volume app-pv-???-1g	5 GiB			  
+    postgresql2:  Bound to volume <new storage name>	5GiB			  
 
 step2: update postgresql deployment configuration to mount current storage claim to postgresql-data-old and mount new storage claim to postgresql-data:
 
