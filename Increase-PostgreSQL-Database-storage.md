@@ -1,7 +1,7 @@
 
 ### The current configuration     
 
-The 1G storage is currectly mounted to /var/lib/pgsql/data in postgresql pod. The PostgreSQL database is under the folder.
+The 1G storage is currectly mounted to /var/lib/pgsql/data in postgresql pod. This is where the PostgreSQL database is located.
 
 Storage:  
 
