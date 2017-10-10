@@ -1,11 +1,13 @@
-**This instruction is to increase GWELLS PostgreSQL store space from 1GiB to 5GiB**
+````
 
-The current configuration is:  
-Storage:  
-    postgresql:  Bound to volume app-pv-152-1g	1 GiB 
+The current configuration is:
+
+Storage:
+    postgresql:  Bound to volume app-pv-152-1g	1 GiB
+
 postgresql deployment configuration:
 
-spec:
+    spec:
 	template:
 		spec:
 		  volumes:
@@ -18,15 +20,15 @@ spec:
 			  mountPath: /var/lib/pgsql/data				
 			  
 
-----------------
+Instructions to increase database storage:
 
 step1: create a new storage for 5GiB
 
-postgresql2:  Bound to volume app-pv-???-1g	5 GiB			  
+    postgresql2:  Bound to volume app-pv-???-1g	5 GiB			  
 
 step2: update postgresql deployment configuration to mount current storage claim to postgresql-data-old and mount new storage claim to postgresql-data:
 
-spec:
+    spec:
 	template:
 		spec:
 		  volumes:
@@ -49,6 +51,7 @@ step4: login to pod and copy data under /var/lib/pgsql/data-old	to /var/lib/pgsq
 
 step5: update postgresql deployment configuration to remove postgresql-data-old:
 
+    spec:
 	template:
 		spec:
 		  volumes:
@@ -64,5 +67,4 @@ step6: verify if a new deployment for postgresql has happened, manually trigger 
 
 step7: verify if application works properly
 
-further consideration: make sure a site maintenance page is displayed before we run the storage increase process
-
+further consideration: make sure a site maintenance page is displayed before we run the storage 
