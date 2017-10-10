@@ -76,4 +76,4 @@ Run command 'oc rsh <pod name>' to rsh to the pod and verify if the data has bee
 **step9**: verify if application works properly
 
 ### Further consideration
-make sure a site maintenance page is displayed before we run the storage 
+A site maintenance page may need to be displayed before we run the storage increase process.
