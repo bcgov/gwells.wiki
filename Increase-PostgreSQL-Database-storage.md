@@ -77,5 +77,8 @@ Postgresql deployment configuration:
 
 **Step9:** verify if application works properly
 
+### Backout Plan
+As the 1G storage postgresql still stays, in case of any failure, just need to restore to the original configuration which can refer to the section on the top. Remember to run the redeployment after all the the configuration is restored.
+
 ### Further consideration
 A site maintenance page may need to be displayed before we run the storage increase process.
