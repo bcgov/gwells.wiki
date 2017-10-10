@@ -30,7 +30,7 @@ Postgresql deployment configuration:
     Run command 'oc rsync <pod name>:/var/lib/pgsql/data <local directory>. This command should copy everything under /var/lib/pgsql/data to local directory  
     Run command 'oc rsh <pod name>' to rsh to the pod and verify if the data has been all copied to load directory, especially the hidden files.  
 
-**Step3:** create a new storage for 5GiB  
+**Step3:** create a new storage postgresql2 for 5GiB  
 
     postgresql2:  Bound to volume <new storage name>	5GiB			  
 
@@ -53,9 +53,9 @@ Postgresql deployment configuration:
 			- name: postgresql-data-old
 			  mountPath: /var/lib/pgsql/data-old
 ````
-**Step5:** verify if a new deployment for postgresql has happened, manually trigger one if not  
+**Step5:** verify if a new deployment for postgresql has happened, manually trigger one if not. After the new pod gets created, the both data and data-old folders should be found under /var/lib/pgsql directory.
 
-**Step6:** login to pod and copy data under /var/lib/pgsql/data-old	to /var/lib/pgsql/data		 	 
+**Step6:** find the new pod, the login to it and copy everything under /var/lib/pgsql/data-old to /var/lib/pgsql/data		 	 
 
 **Step7:** update postgresql deployment configuration to remove postgresql-data-old:  
 ````
