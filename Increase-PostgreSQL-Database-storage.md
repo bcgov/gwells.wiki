@@ -20,7 +20,7 @@ Postgresql deployment configuration:
 			  mountPath: /var/lib/pgsql/data				
 ````			  
 
-### Instructions to increase database storage
+### Increase database storage
 **Step1:** send out the notification to end user if necessary  
 
 **Step2:** backup current database  
