@@ -34,7 +34,7 @@ Postgresql deployment configuration:
 
     postgresql2:  Bound to volume <new storage name>	5GiB			  
 
-**Step4:** update postgresql deployment configuration to mount current storage claim to postgresql-data-old and mount new storage claim to postgresql-data:
+**Step4:** update postgresql deployment configuration to mount current storage claim to postgresql-data-old and mount the new storage claim to postgresql-data:
 ````
     spec:
 	template:
