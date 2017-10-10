@@ -79,6 +79,7 @@ Postgresql deployment configuration:
 
 ### Backout Plan
 As the 1G storage postgresql still stays, in case of any failure, just need to restore to the original configuration which can refer to the section on the top. Remember to run the redeployment after all the the configuration is restored.
+The local backup copied at step2 can be used as source for the restore as well in case the above backout process encountered any issues.
 
 ### Further consideration
 A site maintenance page may need to be displayed before we run the storage increase process.
