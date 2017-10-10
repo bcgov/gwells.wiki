@@ -1,6 +1,8 @@
 
 ### The current configuration     
 
+The 1G storage is currectly mounted to /var/lib/pgsql/data in postgresql pod. The PostgreSQL database is under the folder.
+
 Storage:  
 
     postgresql:  Bound to volume app-pv-152-1g	1 GiB  
