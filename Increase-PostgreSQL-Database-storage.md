@@ -23,7 +23,7 @@ Postgresql deployment configuration:
 ````			  
 
 ### Increase database storage
-**Step1:** send out the notification to end user if necessary  
+**Step1:** send out notifications to end users if necessary  
 
 **Step2:** backup current database  
     Use oc command to login OpenShift  
