@@ -1,9 +1,7 @@
-## This instruction is to increase GWELLS PostgreSQL store space from 1GiB to 5GiB
+**This instruction is to increase GWELLS PostgreSQL store space from 1GiB to 5GiB**
 
-current configuration:
-
-Storage:
-
+The current configuration is:  
+Storage:  
 postgresql:  Bound to volume app-pv-152-1g	1 GiB
 
 
