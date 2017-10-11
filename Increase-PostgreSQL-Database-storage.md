@@ -24,6 +24,7 @@ Postgresql deployment configuration:
 
 ### Increase database storage
 **Step1:** send out notifications to end users if necessary  
+    scale down the application gwell's pod to 0 so that client can't access the application
 
 **Step2:** backup current database  
     Use oc command to login OpenShift  
@@ -32,7 +33,7 @@ Postgresql deployment configuration:
     Run command 'oc rsync <pod name>:/var/lib/pgsql/data <local directory>. This command should copy everything under /var/lib/pgsql/data to local directory  
     Run command 'oc rsh <pod name>' to rsh to the pod and verify if the data has been all copied to load directory, especially the hidden files if there are any.  
 
-**Step3:** create a new 5GiB storage named as postgresql2  
+**Step3:** create a new 2GiB storage named as postgresql2, Openshift will allocate 5G as the maximum size
 
     postgresql2:  Bound to volume <new storage name>	5GiB			  
 
@@ -44,22 +45,22 @@ Postgresql deployment configuration:
 		  volumes:
 			- name: postgresql-data
 			  persistentVolumeClaim:
-				claimName: postgresql2
-			- name: postgresql-data-old
-			  persistentVolumeClaim:
 				claimName: postgresql
+			- name: postgresql-data-new
+			  persistentVolumeClaim:
+				claimName: postgresql2
 	containers:
 		  volumeMounts:
 			- name: postgresql-data
 			  mountPath: /var/lib/pgsql/data				
-			- name: postgresql-data-old
-			  mountPath: /var/lib/pgsql/data-old
+			- name: postgresql-data-new
+			  mountPath: /var/lib/pgsql/data-new
 ````
-**Step5:** verify if a new deployment for postgresql has happened, manually trigger one if not. After the new pod gets created, the both data and data-old folders should be found under /var/lib/pgsql directory.
+**Step5:** verify if a new deployment for postgresql has happened, manually trigger one if not. After the new pod gets created, the both data and data-new folders should be found under /var/lib/pgsql directory. The data-new folder is mapped to the new storage and it should have no any content.
 
-**Step6:** find the new pod, the login to it and copy everything under /var/lib/pgsql/data-old to /var/lib/pgsql/data		 	 
+**Step6:** find the new pod, the login to it and copy everything under /var/lib/pgsql/data to /var/lib/pgsql/data-new		 	 
 
-**Step7:** update postgresql deployment configuration to remove postgresql-data-old:  
+**Step7:** update postgresql deployment configuration as below:  
 ````
     spec:
 	template:
@@ -76,6 +77,8 @@ Postgresql deployment configuration:
 **Step8:** verify if a new deployment for postgresql has happened, manually trigger one if not
 
 **Step9:** verify if application works properly
+
+**Step10:** remember to remove the previous storage to release the persistent volume
 
 ### Backout Plan
 As the 1G storage postgresql still stays, in case of any failure, just need to restore to the original configuration which can refer to the section on the top. Remember to run the redeployment after all the the configuration is restored.
