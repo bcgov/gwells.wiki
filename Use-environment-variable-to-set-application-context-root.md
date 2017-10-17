@@ -21,19 +21,19 @@ Django does not automatically agree with such a treatment and must be adapted. I
 
 ### 2. Update Django
 * In settings.py add:
-`python
+``python
 # Controls app context
 APP_CONTEXT_ROOT = os.getenv('APP_CONTEXT_ROOT','')
-`
+``
 * and change the setting for the statisc files:
-`python
+``python
 if APP_CONTEXT_ROOT:
    STATIC_URL = '/'+ APP_CONTEXT_ROOT +'/static/'
 else:
    STATIC_URL = '/static/' 
-`
+``
 * in url.py change the urls to include the APP_CONTEXT_ROOT setting
-`python
+``python
 # Creating 2 versions of the app_root. One without and one with trailing slash
 # This will allow for any or no additional app_root context to be provided
 app_root = settings.APP_CONTEXT_ROOT
@@ -46,7 +46,7 @@ urlpatterns = [
     url(r'^'+ app_root +'$', views.HomeView.as_view(), name='home'),
     url(r'^'+ app_root_slash +'$', views.well_search, name='home'),
 ....
-`
+``
 ### 3. Set local activate.bat (virtualenv setting)
 * Add:
 `SET APP_CONTEXT_ROOT=groundwater-wells`
