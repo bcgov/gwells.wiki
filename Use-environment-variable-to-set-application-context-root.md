@@ -11,3 +11,9 @@ Django does not automatically agree with such a treatment and must be adapted. I
 1. Test
 
 1. Create/Set Environment Variable in OpenShift
+* Select the environmnet you want to set the variable for. (e.g. Groundwater Wells (Dev)).
+* Select "Overview" from the site menu
+* Open drop down with the systems's URL (e.g. https://gwells-dev.pathfinder.gov.bc.ca/groundwater-wells)
+* Select url in "Deployment Config **gwells**"
+* In the new window, choose "Environment", you have now arrived on the Environ
+
