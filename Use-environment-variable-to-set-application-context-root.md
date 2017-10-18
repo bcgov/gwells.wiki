@@ -22,17 +22,15 @@ Django does not automatically agree with such a treatment and must be adapted. I
 ### 2. Update Django
 * In settings.py add:
 
-`
-# Controls app context
-APP_CONTEXT_ROOT = os.getenv('APP_CONTEXT_ROOT','')
-`
-* and change the setting for the statisc files:
-`
-if APP_CONTEXT_ROOT:
-   STATIC_URL = '/'+ APP_CONTEXT_ROOT +'/static/'
-else:
-   STATIC_URL = '/static/' 
-`
+`# Controls app context`
+`APP_CONTEXT_ROOT = os.getenv('APP_CONTEXT_ROOT','')`
+```
+`* and change the setting for the statisc files:`
+```
+`if APP_CONTEXT_ROOT:`
+   `STATIC_URL = '/'+ APP_CONTEXT_ROOT +'/static/'`
+`else:`
+   `STATIC_URL = '/static/'` 
 
 * in url.py change the urls to include the APP_CONTEXT_ROOT setting
 
