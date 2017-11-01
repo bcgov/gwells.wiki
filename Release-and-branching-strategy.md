@@ -14,6 +14,5 @@ The GWELLS team uses 2 main branches, Developer and Master, based on ‘[A succe
 Forked repositories can use other branches (such as feature branches) as required. Features are then merged through a pull request to the Developer branch in the GWELLS repository. When a release is planned, the Developer branch is merged into the Master branch.
 
 The Master branch is a replication of production. Do not merge features into this branch. Patches and critical bug fixes should be made on the master branch and pulled into the developer branch.
-
-
+![ ](https://raw.githubusercontent.com/cwevans/TrelloToTables/master/branching%20strategy.gif)
 
