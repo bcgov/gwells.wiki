@@ -48,7 +48,8 @@ The pgcrypto extension is required to create uuids. The postgres_fdw extension i
 To validate the the foreign data wrapper is functioning, use \d to list all artefacts in the gwells database. Because the foreign data tables are not treated in precisely the same way as native tables they are not listed when applying a \dt command.
 
 ## 5. Perform the python migration of the novel database
-__steps 5 is included in the gwells/database/scripts/load_db.sh script
+
+_steps 5 is included in the gwells/database/scripts/load_db.sh script_
 
     //make migrations to adapt the current schema to the current model -- this is for developers only
     python manage.py makemigrations
@@ -57,7 +58,8 @@ __steps 5 is included in the gwells/database/scripts/load_db.sh script
     python manage.py migrate
 
 ## 6. Migrate the data from the legacy database to the novel database
-__steps 6 is included in the gwells/database/scripts/load_db.sh script
+
+_steps 6 is included in the gwells/database/scripts/load_db.sh script_
 
     //truncate the old data while maintaining the new structure --> gwells/database/scripts/clear-tables.sql
 
