@@ -44,3 +44,41 @@ The pgcrypto extension is required to create uuids. The postgres_fdw extension i
     GRANT USAGE ON SCHEMA ${LEGACY_SCHEMA_NAME} TO ${DATABASE_USER};
     GRANT SELECT ON ALL TABLES IN SCHEMA ${LEGACY_SCHEMA} TO ${DATABASE_USER};
     GRANT USAGE ON FOREIGN SERVER ${LEGACY_DATABASE_NAME} TO ${DATABASE_USER};
+
+To validate the the foreign data wrapper is functioning, use \d to list all artefacts in the gwells database. Because the foreign data tables are not treated in precisely the same way as native tables they are not listed when applying a \dt command.
+
+## 5. Perform the python migration of the novel database
+__steps 5 is included in the gwells/database/scripts/load_db.sh script
+
+    //make migrations to adapt the current schema to the current model -- this is for developers only
+    python manage.py makemigrations
+
+    //migrate from the prior database schema to the current database schema
+    python manage.py migrate
+
+## 6. Migrate the data from the legacy database to the novel database
+__steps 6 is included in the gwells/database/scripts/load_db.sh script
+
+    //truncate the old data while maintaining the new structure --> gwells/database/scripts/clear-tables.sql
+
+    //load static data from code tables. this is stored in csv files in gwells/database/code-tables --> \include data-load-static-codes.sql
+
+    //create the transform table for the wells_wells to gwells_well data migration --> gwells/database/scripts/create-xform-gwells-well-ETL-table.sql
+    //the transform table is used as part of a pipeline which performs some code translations
+
+    //populate the transform table from the legacy wells_wells table --> gwells/database/scripts/populate-xform-gwells-well.sql
+   
+    //complete the wells data migration from the transform table --> gwells/database/scripts/populate-gwells-well-from-xform.sql
+    
+    //migrate the screens data from the legacy database to the novel database --> gwells/database/scripts/migrate_screens.sql
+
+    psql --dbname postgresql://${DATABASE_USER}:${DATABASE_USER_PASSWORD}@127.0.0.1:5432/${DATABASE_NAME} <<EOF
+    \include clear-tables.sql
+    \include data-load-static-codes.sql
+    \include create-xform-gwells-well-ETL-table.sql
+    \include populate-xform-gwells-well.sql
+    \include populate-gwells-well-from-xform.sql 
+    \include migrate_screens.sql
+    EOF
+
+## 7. Log into psql to make sure that everything worked.
