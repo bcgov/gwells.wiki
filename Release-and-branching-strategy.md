@@ -9,7 +9,7 @@ We use [semantic versioning](http://semver.org/) following this format:
 
 ## Branching strategy
 
-The GWELLS team uses 2 main branches, Developer and Master, based on ‘[A successful git branching model](http://nvie.com/posts/a-successful-git-branching-model/)’.
+The GWELLS team uses 2 main branches, `developer` and `master`, based on ‘[A successful git branching model](http://nvie.com/posts/a-successful-git-branching-model/)’.
 
 Forked repositories can use other branches (such as feature branches) as required. Features are then merged through a pull request to the Developer branch in the GWELLS repository. When a release is planned, the Developer branch is merged into the Master branch.
 
