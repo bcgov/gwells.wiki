@@ -31,3 +31,4 @@ After the successful re-deploy, we need to repeat for :prod.
 oc tag openshift-postgresql-oracle-fdw:latest openshift-postgresql-oracle-prod
 oc get istag | grep openshift-postgresql-oracle-fdw
 ```
+NOTE: There are additional details at the [BCDevOps/openshift-wiki](https://github.com/BCDevOps/openshift-wiki/wiki/Postgresql---unexpected-data-beyond-EOF-in-block).
