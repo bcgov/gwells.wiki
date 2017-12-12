@@ -15,6 +15,6 @@ mv userdata userdata_broken
 
 Re-deploy the postgres pod via the console (note that you may need to exit the debug shell if you hit the 'resource limit exceeded' message which stops the re-deploy.
 
-The database will create a new \userdata folder and an empty set of database files.  Once the fresh database is up, the gwells pod should re-deploy and run db-replicate.sh.  If not (i.e. the database crashed hard, and the gwells pod is unaware that it needs to re-deploy and run the post-hook which starts db-replicate.sh), then you can open the the terminal of gwells pod and run db-replicate.sh
+The database will create a new `\userdata` folder and an empty set of database files.  Once the fresh database is up, the gwells pod should re-deploy and run `db-replicate.sh`.  If not (i.e. the database crashed hard, and the gwells pod is unaware that it needs to re-deploy and run the post-hook which starts `db-replicate.sh`), then you can open the the terminal of gwells pod and run `db-replicate.sh`
 
-Monitor the log output of the db-replicate.sh script to ensure the data replication completes.
+Monitor the log output of the `db-replicate.sh` script to ensure the data replication completes.
