@@ -11,9 +11,6 @@ There are approximately (<enter thousands of documents) historical documents and
 
 In the GWELLS world, we envision buckets of documents, one for public-releasable and the other for not-yet-public-releaseable.  Once staff had approved a document for release, that document would be moved to the other bucket.
 
-[High-Level Diagram](https://gist.github.com/garywong-bc/50b626be7ac3cd0b55ed2ca0ced9dedd#file-related-documents-jpg)
-
-
 ![](https://gist.githubusercontent.com/garywong-bc/50b626be7ac3cd0b55ed2ca0ced9dedd/raw/fca98bed0d701816cf21493adc2e62fd6cd87145/related-documents.jpg)
 
 See [Conceptual Requirements](https://spc-env.gov.bc.ca/WISP/GWELLS%20Project%20Documents/03_Analysis/Document%20Management%20Requirements/Conceptual%20Requirements.docx) for more details.
