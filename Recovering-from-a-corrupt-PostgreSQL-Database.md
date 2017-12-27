@@ -1,4 +1,4 @@
-If symptoms appear pointing to a corrupted database (e.g. database pod was killed without a graceful shutdown), then the postgres pod will not be able to restart.
+If symptoms appear pointing to a corrupted database (e.g. database pod was killed without a graceful shutdown), then the postgres pod will not be able to restart.  NOTE this is a rare case where the pod is indeed started successfully, but the DB isn't able to come up.
 
 In that case, find the identifier for the pod that is 'Crash looping', and `oc debug` into it.
 ```
@@ -12,6 +12,8 @@ In that debug shell,
 cd /var/lib/pgsql/data
 mv userdata userdata_broken
 ```
+
+IMPORTANT:  In the rare case where the DB pod is up, be sure to scale it down to zero before moving that `userdata/` folder.  Otherwise, the fresh DB may be corrupted by the DB pod attempting logging, checkpoints, etc . But in this case, you must exist the Debug Pod prior to restarting as the DB Pod, as you may run out of resources (i.e. both the running Debug and running DB pod count as two running pods). 
 
 Re-deploy the postgres pod via the console (note that you may need to exit the debug shell if you hit the 'resource limit exceeded' message which stops the re-deploy.
 
