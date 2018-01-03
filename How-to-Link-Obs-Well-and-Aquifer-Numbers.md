@@ -5,5 +5,10 @@ Not all groundwater observation wells and aquifer numbers are available to link 
 3. Click on the 'Select' tool
 4. Using the select tool, highlight all active and inactive observation wells in B.C.
 5. Use the select tool options to export the data
-## Acquifers
-1. 
+## Aquifers
+1. Go to the [Aquifer Classification Database](https://a100.gov.bc.ca/pub/wells/public/common/aquifer_report.jsp)
+2. Add checkmarks to the aquifer number and aquifer description boxes
+3. Add % to the aquifer number field
+4. Click submit to see the full list
+
+All aquifers with a blank aquifer description field do not have a downloadable report.
