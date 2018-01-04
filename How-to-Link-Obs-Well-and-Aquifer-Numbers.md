@@ -23,7 +23,7 @@ Not all groundwater observation wells and aquifer numbers are available to link 
 7. Copy the filtered row to a new sheet.
 8. Rename the Aq. No column to aquifer_id in the new sheet.
 9. Export the new sheet as a CSV
-10. Save the generated CSV to database/external-data in the gwells clone
+10. Save the generated CSV to database/external-data in the gwells clone as AquiferWithDescription.csv
 11. Run database/cron/post-deploy.sh
 
 All aquifers with a blank aquifer description field do not have a downloadable report.
