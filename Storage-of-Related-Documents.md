@@ -32,7 +32,7 @@ NOTE: CSNR InfoSec has asked about security, and some it is addressed on the Ama
       "Condition": {
         "IpAddress": {
           "aws:SourceIp": [
-            "142.34.143.128/26",
+            "xxx.yy.zzz.128/26",
             "2001:DB8:1234:5678::/64"
           ]
         },
