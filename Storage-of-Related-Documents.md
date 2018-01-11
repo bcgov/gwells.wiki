@@ -17,4 +17,27 @@ In the GWELLS world, we envision buckets of documents, one for public-releasable
 
 See [Conceptual Requirements](https://spc-env.gov.bc.ca/WISP/GWELLS%20Project%20Documents/03_Analysis/Document%20Management%20Requirements/Conceptual%20Requirements.docx) for more details.
 
-NOTE: CSNR InfoSec has asked about security, and some it is addressed on the Amazon AWS FAQ [page](https://aws.amazon.com/s3/faqs/#security).
+NOTE: CSNR InfoSec has asked about security, and some it is addressed on the Amazon AWS FAQ [page](https://aws.amazon.com/s3/faqs/#security). The GWELLS S3 Bucket will have an additional security policy enabled (see  [Whitelisting of IP ranges](https://docs.aws.amazon.com/AmazonS3/latest/dev/example-bucket-policies.html).
+```
+{
+  "Id":"PolicyId2",
+  "Version":"2018-01-05",
+  "Statement":[
+    {
+      "Sid":"AllowIPmix",
+      "Effect":"Allow",
+      "Principal":"*",
+      "Action":"s3:*",
+      "Resource":"arn:aws:s3:::gwells-doc/*",
+      "Condition": {
+        "IpAddress": {
+          "aws:SourceIp": [
+            "142.34.143.128/26",
+            "2001:DB8:1234:5678::/64"
+          ]
+        },
+      }
+    }
+  ]
+}
+```
