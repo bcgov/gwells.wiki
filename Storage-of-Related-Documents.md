@@ -23,7 +23,10 @@ OpenShift Opaque Secrets are used to specify settings:
 * MINIO_ACCESS_KEY=<>
 * MINIO_SECRET_KEY=<>
 
-By definition the S3_* secrets are for the publicly viewable documents.  The MINIO_* secrets are for accessing the internal Minio S3 server (deployed on the gwells-minio pod).
+By definition the S3_* secrets are for the publicly viewable documents.  The MINIO_* secrets are for accessing the internal Minio S3 server (deployed on the gwells-minio pod).  Since the [Minio SDK](https://docs.minio.io/docs/python-client-quickstart-guide) to access both S3 servers (public and private), there will need be another pair of keys:
+* S3_ACCESS_KEY=<>
+* S3_SECRET_KEY=<>
+
 
 NOTE: CSNR InfoSec has asked about security, and some it is addressed on the Amazon AWS FAQ [page](https://aws.amazon.com/s3/faqs/#security). The GWELLS S3 Bucket will have an additional security policy enabled (see  [Whitelisting of IP ranges](https://docs.aws.amazon.com/AmazonS3/latest/dev/example-bucket-policies.html).
 ```
