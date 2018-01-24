@@ -41,3 +41,10 @@ NOTE: CSNR InfoSec has asked about security, and some it is addressed on the Ama
   ]
 }
 ```
+OpenShift Opaque Secrets are used to specify settings:
+* S3_HOST=s3.ca-central-1.amazonaws.com
+* S3_ROOT_BUCKET=gwells-docs
+* MINIO_ACCESS_KEY=<>
+* MINIO_SECRET_KEY=<>
+
+By definition the S3_* secrets are for the publicly viewable documents.  The MINIO_* secrets are for accessing the internal Minio S3 server (deployed on the gwells-minio pod).
