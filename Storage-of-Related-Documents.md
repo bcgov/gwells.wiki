@@ -1,4 +1,4 @@
-GWELLS has, and will continue to, accept related documentation with well construction, alteration, decommission reports.  They are PDF's, JPG's, etc and are currently stored on the LANShare:
+GWELLS has, and will continue to, accept related documentation with well construction, alteration, decommission reports.  They are PDF's, JPG's, etc and are currently stored on the Z:\\ LANShare:
 * \\\level\s400005\WPS\
 
 The filenames are currently of the form "WTN 69913_Well Construction.pdf" or "WTN 69953_Well Alteration.pdf" (i.e. WTN 'space' Well-Tag-Number 'underscore' type-of-document.file-type), and organized within subfolders:
