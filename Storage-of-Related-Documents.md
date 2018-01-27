@@ -28,28 +28,19 @@ By definition the S3_* secrets are for the publicly viewable documents.  The MIN
 * S3_SECRET_KEY=<>
 
 
-NOTE: CSNR InfoSec has asked about security, and some it is addressed on the Amazon AWS FAQ [page](https://aws.amazon.com/s3/faqs/#security). The GWELLS S3 Bucket will have an additional security policy enabled (see  [Whitelisting of IP ranges](https://docs.aws.amazon.com/AmazonS3/latest/dev/example-bucket-policies.html).
+NOTE: CSNR InfoSec has asked about security, and some it is addressed on the Amazon AWS FAQ [page](https://aws.amazon.com/s3/faqs/#security). The GWELLS S3 Bucket will have an additional security policy enabled (see  [Denies Access to AWS Based on the Source IP](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_examples_aws_deny-ip.html).
 ```
 {
-  "Id":"PolicyId2",
-  "Version":"2018-01-05",
-  "Statement":[
-    {
-      "Sid":"AllowIPmix",
-      "Effect":"Allow",
-      "Principal":"*",
-      "Action":"s3:*",
-      "Resource":"arn:aws:s3:::gwells-doc/*",
-      "Condition": {
-        "IpAddress": {
-          "aws:SourceIp": [
-            "xxx.yy.zzz.128/26",
-            "2001:DB8:1234:5678::/64"
-          ]
-        },
-      }
-    }
-  ]
+  "Version": "2012-10-17",
+  "Statement": {
+    "Effect": "Deny",
+    "Action": "*",
+    "Resource": "*",
+    "Condition": {"NotIpAddress": {"aws:SourceIp": [
+      "192.0.2.0/24",
+      "203.0.113.0/24"
+    ]}}
+  }
 }
 ```
 
