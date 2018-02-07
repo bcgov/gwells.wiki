@@ -1,0 +1,5 @@
+Symptom - Invalid response unauthorized client
+Cause - Keycloak config
+
+Symptom - mismatches in counts 361 to 362 
+Cause - outdated data set
