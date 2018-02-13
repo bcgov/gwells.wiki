@@ -85,4 +85,6 @@ _steps 6 is included in the gwells/database/scripts/load_db.sh script_
     \include migrate_screens.sql
     EOF
 
-## 7. Log into psql to make sure that everything worked.
+Note that the (post-deploy script)[https://github.com/bcgov/gwells/blob/developer/database/cron/post-deploy.sh] will refresh all lookup codes, as well as replicate from the foreign tables.  The (db-replicate script)[https://github.com/bcgov/gwells/blob/developer/database/cron/db-replicate.sh] will assume the lookup code tables are up-to-date and just replicate from the foreign tables.
+
+## 7. Log into psql to make sure that everything worked (i.e. \d wells.*)
