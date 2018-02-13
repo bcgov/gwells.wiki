@@ -32,6 +32,8 @@ The pgcrypto extension is required to create uuids. The postgres_fdw extension i
     //restore the legacy database
     pg_restore --dbname postgresql://${LEGACY_DATABASE_USER}:${LEGACY_DATABASE_USER_PASSWORD}@127.0.0.1:5432/${LEGACY_DATABASE_NAME} --no-owner --no-privileges ${LEGACY_DATABASE_DUMP_LOCATION}
 
+Note that there is now a (script)[https://github.com/bcgov/gwells/blob/developer/database/xfer-to-local-fdw/setup-xfer.sh] to export, and download to local, the Oracle legacy tables (via the Foreign Data Wrapper on moe-gwells-test).  It will only export what is replicated (DB_REPLICATE=None/Subset/Full) and currently imports into the local DB as 'wells' schema; a future version of this script will support any accessible schema such as 'public'.
+
 ## 4. Add the foreign data wrapper to the novel database
     //connect to psql
     psql -U${DATABASE_USER} -d${DATABASE_NAME}
