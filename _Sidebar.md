@@ -18,7 +18,6 @@
 * [Example of *.yaml to create PVC](Example-of-*.yaml--to-create-PVC)
 ### Testing Strategy
 1. [Introduction](Introduction)
-1. [Risks](Risks),_Dependencies,_Assumptions,_and_Constraints
 1. [Test_Process_in_an_Agile_Context](Test_Process_in_an_Agile_Context)
 1. [Detailed_Test_Strategies](Detailed_Test_Strategies)
 1. [Test_Environments_Needs](Test_Environments_Needs)
