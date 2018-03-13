@@ -17,23 +17,12 @@
 * [Storage of Related Documents](Storage-of-Related-Documents)
 * [Example of *.yaml to create PVC](Example-of-*.yaml--to-create-PVC)
 ### Testing Strategy
-1. Introduction
-1. Risks, Dependencies, Assumptions, and Constraints
-1. Test Process in an Agile Context
-1. Detailed Test Strategies
-    Unit Test Strategy
-    Integration Test Strategy
-    Functional Test Strategy
-        Exploratory Testing
-    System Test Strategy
-    User Acceptance Test Strategy
-    Smoke Test Strategy
-    Regression Test Strategy
-    Performance Test Strategy
-    Security Test Strategy
-    Test Automation Strategy
-1. Test Environments Needs
-1. Test Tool Needs
-1. Definition of Done for Testing (DoD)
-1. Testing Principles
-1. Continuous Improvement Process (CIP)
+1. [Introduction](Introduction)
+1. [Risks](Risks),_Dependencies,_Assumptions,_and_Constraints
+1. [Test_Process_in_an_Agile_Context](Test_Process_in_an_Agile_Context)
+1. [Detailed_Test_Strategies](Detailed_Test_Strategies)
+1. [Test_Environments_Needs](Test_Environments_Needs)
+1. [Test_Tool_Needs](Test_Tool_Needs)
+1. [Definition_of_Done_for_Testing_(DoD)](Definition_of_Done_for_Testing_(DoD))
+1. [Testing_Principles](Testing_Principles)
+1. [Continuous_Improvement_Process_(CIP)](Continuous_Improvement_Process_(CIP))
