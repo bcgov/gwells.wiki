@@ -19,8 +19,8 @@
 ### Testing Strategy
 1. [Introduction](Introduction)
 1. [Test Process in an AgileContext](Test_Process_in_an_Agile_Context)
-1. [Detailed Test Strategies](Detailed_Test_Strategies)
-1. [Test Environments Needs](Test_Environments_Needs)
+1. [Detailed Test Strategies](Detailed Test Strategies)
+1. [Test Environments Needs](Test Environments Needs)
 1. [Test Tool Needs](Test_Tool_Needs)
 1. [Definition of Done for Testing (DoD)](Definition_of_Done_for_Testing_(DoD))
 1. [Testing Principles](Testing_Principles)
