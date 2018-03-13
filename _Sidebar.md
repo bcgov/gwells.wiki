@@ -21,19 +21,19 @@
 1. Risks, Dependencies, Assumptions, and Constraints
 1. Test Process in an Agile Context
 1. Detailed Test Strategies
-1.1 Unit Test Strategy
-5.2 Integration Test Strategy
-5.3 Functional Test Strategy
-5.3.1 Exploratory Testing
-5.4 System Test Strategy
-5.5 User Acceptance Test Strategy
-5.6 Smoke Test Strategy
-5.7 Regression Test Strategy
-5.8 Performance Test Strategy
-5.9 Security Test Strategy
-5.10 Test Automation Strategy
-7. Test Environments Needs
-8. Test Tool Needs
-10. Definition of Done for Testing (DoD)
-11. Testing Principles
-12. Continuous Improvement Process (CIP)
+    Unit Test Strategy
+    Integration Test Strategy
+    Functional Test Strategy
+        Exploratory Testing
+    System Test Strategy
+    User Acceptance Test Strategy
+    Smoke Test Strategy
+    Regression Test Strategy
+    Performance Test Strategy
+    Security Test Strategy
+    Test Automation Strategy
+1. Test Environments Needs
+1. Test Tool Needs
+1. Definition of Done for Testing (DoD)
+1. Testing Principles
+1. Continuous Improvement Process (CIP)
