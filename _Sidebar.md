@@ -11,6 +11,7 @@
 * [Release and branching strategy](Release-and-branching-strategy)
 * [Use environment variable to set application context root](Use-environment-variable-to-set-application-context-root)
 ### Code
+* [Development Guidelines](Development-Guidelines)
 * [How to Link Obs Well and Aquifer Numbers](How-to-Link-Obs-Well-and-Aquifer-Numbers)
 * [Bug Symptoms and Causes](Bug-Symptoms-and-Causes)
 ### Document Storage
