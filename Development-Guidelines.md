@@ -24,8 +24,8 @@ To ensure that future additions to the code base are continuously improving the 
 
 * The Vue community tends to use the ["Standard" style guide](https://github.com/standard/standard). Some of the most obvious differences between Standard and AirBNB are no semi-colons, and a space between function names and parentheses - e.g.,  ```function () { ... }```. Running ```npm install``` in the ```frontend``` folder will automatically install a linter with Standard rules.
 * Use single file components when it makes sense. For example, a modal that can be re-used on other pages, or clearly separated sections of a single page (header, footer etc).
-* Run tests with ```npm run test``` or ```npm run watch``` (auto-watch files and run tests on files that you change)
 
 ### Vue unit tests
+* Run tests with ```npm run test``` or ```npm run watch``` (auto-watch files and run tests on files that you change)
 * Vue unit tests use [Jest](https://facebook.github.io/jest/) and [vue-test-utils](https://vue-test-utils.vuejs.org/en/). Refer to the current tests or the documentation for each for guidance on writing more.
 * The general workflow for writing a test is to shallow render a component (render one component and its immediate child components only), then search for the tag or id's in the HTML (``` wrapper.find("p") ```) or inspect the Vue instance data (``` wrapper.vm.myVariable ```).
