@@ -7,7 +7,7 @@ To ensure that future additions to the code base are continuously improving the 
 * Follow [PEP-8 Style Guide](https://www.python.org/dev/peps/pep-0008/) for basic guidelines on style and organization. This includes using 4 spaces instead of tabs for indents, using upper case for class names (e.g. ```MyClassName()```), and using lower case with underscores for functions and variables (e.g. ```my_function_name()``` and ```my_variable_name```).
 * Enable PEP-8 linting in your IDE.
 * Further suggestions:
-  * PEP-8 suggests a 79 character line limit, but that is difficult to work within. GitHub can display up to 110-120 characters per line for reviewing changes (depending on browser), so please wrap long lines before reaching this length.
+  * PEP-8 suggests a 72 character line limit, but that is difficult to work within. GitHub can display up to 110-120 characters per line for reviewing changes (depending on browser), so please wrap long lines before reaching this length.
 
 ## Django
 
