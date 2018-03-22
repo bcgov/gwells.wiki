@@ -1,6 +1,6 @@
 # GWELLS Development Guidelines
 
-To ensure that future additions to the code base are continuously improving the overall code quality, please follow these development guidelines:
+To ensure that future additions to the code base are continuously improving the overall code quality, please follow these guidelines:
 
 ## Python
 
