@@ -19,10 +19,4 @@
 * [Example of *.yaml to create PVC](Example-of-*.yaml--to-create-PVC)
 ### Testing Strategy
 1. [Introduction](Introduction)
-1. [Test Process in an AgileContext](Test-Process-in-an-Agile-Context)
-1. [Detailed Test Strategies](Detailed-Test-Strategies)
-1. [Test Environments Needs](Test-Environments-Needs)
-1. [Test Tool Needs](Test-Tool-Needs)
-1. [Definition of Done for Testing (DoD)](Definition-of-Done-for-Testing-(DoD))
-1. [Testing Principles](Testing-Principles)
-1. [Continuous Improvement Process (CIP)](Continuous-Improvement-Process-(CIP))
+
