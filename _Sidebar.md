@@ -19,7 +19,7 @@
 * [Example of *.yaml to create PVC](Example-of-*.yaml--to-create-PVC)
 ### Testing Strategy
 1. [Introduction](Introduction)
-1. [Core Strategy)[Core-Strategy)
+1. [Core Strategy](Core-Strategy)
 1. [Developer Testing](Developer-Testing)
 1. [BDD Testing](BDD-Testing)
 1. [Other Testing](Other-Testing)
