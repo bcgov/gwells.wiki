@@ -7,3 +7,5 @@ This approach does require the following concepts to be implemented:
 * Automated functional/business testing
 * Full result disclosure
 
+### "Shift-left" testing
+> Shift left testing is an approach to software testing and system testing in which testing is performed earlier in the lifecycle (i.e., moved left on the project timeline). It is the first half of the maxim "Test early and often."
