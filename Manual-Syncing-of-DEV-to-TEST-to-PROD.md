@@ -2,7 +2,7 @@ In the case where the Django migrations are out-of-sync, it will be necessary to
 
 a) deploy to the lower environment (e.g DEV) successfully, and export that DB (simplest to do on the postgres pod, as opposed to the gwells pod).  Wait at the "Deploy to <>' Jenkins GUI prompt.
 
-```pg_dump -d gwells -U userGN0  -Fc --no-privileges -no-tablespaces --schema=public > gwells-dev-recover.dmp```
+```pg_dump -d gwells -U userGN0  -Fc --no-privileges --no-tablespaces --schema=public > gwells-dev-recover.dmp```
 
 b) rsync that *.dmp file to the local machine
 
