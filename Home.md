@@ -3,5 +3,4 @@
 ## What is GWELLS building?
 Have a look at our [Trello board](https://trello.com/b/2UQZgXHR) for planned and completed features.
 ## Collaborate with us
-* [Team Slack Channel](https://devopspathfinder.slack.com/messages/C5WMQ2V0X/team/)
 * [Team members](https://bcdevexchange.org/projects/prj-gwells)
