@@ -2,7 +2,6 @@
 ### Database
 * [Manual Syncing of DEV to TEST to PROD](Manual-Syncing-of-DEV-to-TEST-to-PROD)
 * [Setup GWells data migration for local dev test](Setup-GWells-data-migration-for-local-dev-test)
-* [Refresh GWELLS Postgres DB from live Oracle DB](Refresh-GWELLS-Postgres-DB-from-live-Oracle-DB)
 * [Update PostGres Oracle Foreign Data Wrapper image](Update-PostGres-Oracle-Foreign-Data-Wrapper-image)
 * [Increase PostgreSQL Database storage](Increase-PostgreSQL-Database-storage)
 * [Regular Corruption of the PostgreSQL DB](Regular-Corruption-of-the-PostgreSQL-DB)
