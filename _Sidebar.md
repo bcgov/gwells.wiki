@@ -1,5 +1,6 @@
 [Home](Home)
 ### Database
+* [Restore a database backup manually](Restore-a-database-backup-(manual))
 * [Manual Syncing of DEV to TEST to PROD](Manual-Syncing-of-DEV-to-TEST-to-PROD)
 * [Setup GWells data migration for local dev test](Setup-GWells-data-migration-for-local-dev-test)
 * [Update PostGres Oracle Foreign Data Wrapper image](Update-PostGres-Oracle-Foreign-Data-Wrapper-image)
