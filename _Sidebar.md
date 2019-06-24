@@ -1,6 +1,6 @@
 [Home](Home)
 ### Getting started
-* [Full workflow: taking on a task, writing code, deploying to prod](Full-workflow:-taking-on-a-task,-writing-code,-deploying-to-prod)
+* [Working on GWELLS (full workflow from writing code to deploying to prod)](Working-on-GWELLS)
 ### Database
 * [Restore a database backup manually](Restore-a-database-backup-(manual))
 * [(Archived) Manual Syncing of DEV to TEST to PROD](Manual-Syncing-of-DEV-to-TEST-to-PROD)
