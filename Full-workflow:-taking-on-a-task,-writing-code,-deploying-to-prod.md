@@ -1,5 +1,14 @@
 # How to Contribute Code to GWELLS - Start to Finish
 
+1. [Get a ticket from Trello](#Get-a-ticket-from-trello)
+1. [Create a new git branch](#Create-a-new-git-branch)
+1. [Write code](#Write-code)
+1. [Make a pull request](#Make-a-pull-request)
+1. [Merge](#Merge)
+1. [Release pipeline (Deploy new code to staging)](#Release-pipeline)
+1. [Deploy to production](#Deploying-to-production)
+1. [Something went wrong!](#Something-went-wrong)
+
 ## Get a ticket from Trello
 
 GWELLS issues are documented on [our Trello board](https://trello.com/b/2UQZgXHR/wells-project-board).  If you already have access to the board and you want to notify others that you are taking on a ticket, click on the ticket and add yourself using the "Members" option.
@@ -64,7 +73,7 @@ Once the staging site has been updated with your freshly merged pull request and
 
 ### Prod deployment
 
-If there's an error in the production deployment, the application pod should revert to the previously running version automatically.  However, if the database migrations were successful, they may still be applied.  As long as migrations are always compatible with the previous version of code, that may not be an emergency. However, the database backup is available if really needed. See (Restoring from a database backup).
+If there's an error in the production deployment, the application pod should revert to the previously running version automatically.  However, if the database migrations were successful, they may still be applied.  As long as migrations are always compatible with the previous version of code, that may not be an emergency. The database backup is available if really needed. See (Restoring from a database backup).
 
 ### Staging deployment
 
