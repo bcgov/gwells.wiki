@@ -73,7 +73,7 @@ Once the staging site has been updated with your freshly merged pull request and
 
 ### Prod deployment
 
-If there's an error in the production deployment, the application pod should revert to the previously running version automatically.  However, if the database migrations were successful, they may still be applied.  As long as migrations are always compatible with the previous version of code, that may not be an emergency. The database backup is available if really needed. See (Restoring from a database backup).
+If there's an error in the production deployment, the application pod should revert to the previously running version automatically.  However, if the database migrations were successful, they may still be applied.  As long as migrations are always compatible with the previous version of code, that may not be an emergency. The database backup is available if really needed. See Restoring from a database backup in the Wiki.
 
 ### Staging deployment
 
