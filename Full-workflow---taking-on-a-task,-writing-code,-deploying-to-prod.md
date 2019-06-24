@@ -54,6 +54,8 @@ Once approved, merge the pull request into `release` and delete your branch.  Me
 
 Merging a PR into `release` will trigger the release pipeline.  In about 15 minutes, your new feature will be deployed to the staging site.  You can check the progress in the `Release` pull request, which is usually open. 
 
+No `Release` pull request?  Open a pull request from `release` to `master` and the release pipeline will start automatically.
+
 ## Deploying to production
 
 Once the staging site has been updated with your freshly merged pull request and all the tests have passed, you can deploy to production in Jenkins.  Click any of the "Details" links in the pull request stage checks/statuses on the `Release` PR page.  Approving deployment to production will trigger a pre-deploy database backup, and then migrations will run, and then a "rolling" release will occur (the old application will stay up serving traffic until the new application is fully deployed).
@@ -73,6 +75,6 @@ Errors in staging deployment can happen because your new application code and da
 If you think something went wrong with your dev deployment, you can create a brand new one simply by closing your PR and re-opening it.
 
 ### Pipeline isn't running
-
+* Check that there is an open Release pull request.  If it's not there, open it and the pipeline will be triggered automatically.
 * Check Jenkins has free executors available (see status of pipelines in bottom left).  If all the executors are running, increase executors to 20 in `manage jenkins` or stop pipelines that are stuck/not needed.
 * Check Quota in OpenShift (DEV environment).  If environments/resources are not being cleaned up, this may prevent deployments from running ("Deploy to Dev" stage always failing).  Check `Manage Jenkins > In process script approval` and make sure that the cleanup script is approved to run.
