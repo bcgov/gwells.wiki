@@ -8,6 +8,9 @@ An underground layer of water-bearing permeable rock, rock fractures or unconsol
 **bgl**  
 Below ground level
 
+**btoc**
+Below top of (well) casing
+
 **Lithology**  
 Composition and physical characteristics of the well. Typically describes the types of rocks found at specific heights/levels/layers in a drilled well.
 
