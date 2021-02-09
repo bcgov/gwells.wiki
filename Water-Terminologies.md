@@ -8,7 +8,7 @@ An underground layer of water-bearing permeable rock, rock fractures or unconsol
 **bgl**  
 Below ground level
 
-**btoc**. 
+**btoc**  
 Below top of (well) casing
 
 **Lithology**  
