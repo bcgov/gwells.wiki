@@ -44,3 +44,69 @@ NOTE: CSNR InfoSec has asked about security, and some it is addressed on the Ama
 }
 ```
 
+# How Attachments are grabbed in GWELLS
+```mermaid
+sequenceDiagram
+    actor User
+    participant Browser
+    participant API Endpoint
+    participant Controller
+    participant Minio
+    participant S3
+
+    User ->> Browser: User loads Well page
+    Browser ->> API Endpoint: API Call using QS Params /{resource}/{id}/files with Bearer Token
+    API Endpoint ->> Controller: Request Forwarded to Controller
+    Controller ->> Controller: API Checks permissions from token for private files
+    Controller ->> Minio: getDocuments({id}, {resource}, private_files)
+    Minio ->> Minio: ID converted to prefix based on resource type
+    Minio ->> Minio: Bucket determined from ID
+    Minio ->> S3: MINIO Calls list_objects for [public] files in bucket
+    S3 -->> Minio: Return all files in format "{resource}{id}..." marked public
+    alt authenticated user
+        Minio ->> S3: MINIO Calls list_objects for [private] files in bucket
+    S3 -->> Minio: Return all files in format "{resource}{id}..." marked private
+    end
+    Minio -->> Controller: List of objects are iterated and formatted
+    Controller -->> API Endpoint: API returns an array of objects
+    API Endpoint -->> Browser: Links to filenames are displayed on the page
+    Browser -->> User: User can access Files
+
+```
+## Key Notes: 
+- GWELLS  uses Param strings to indicate wells, aquifers and other resources.
+- Attachments are stored in buckets based on **resource type** and **ID** 
+    - Resource `Wells` **->** `/WTN_`
+    - ID `83246` **->** `080000`
+    
+- The API uses credentials obtained from the Bearer Token to determine if private files will be shared.
+
+## Conclusion:
+The storage method does not need to change as its keeping buckets based on the Well ID, but by appending a date object to the end of the filename, we can modify how data is displayed on the page, prevent naming collisions, and help differentiate the objects (by date!)
+
+## Sequence Diagram 
+```mermaid
+  sequenceDiagram
+    participant Browser
+    participant WellDetail.Vue
+    participant ApiService
+    participant ListFiles
+    participant Shortcuts
+    participant Minio
+
+    Browser ->> WellDetail.Vue: fetchWellData() 
+    WellDetail.Vue ->> ApiService: get(resource, id)
+    ApiService -->> WellDetail.Vue: <<response>>
+    WellDetail.Vue ->> ApiService: query(url)
+    ApiService ->> ListFiles: get(self, request, tag)
+    ListFiles ->> Shortcuts: get_object_or_404()
+    Shortcuts -->> ListFiles: <<response>>
+    alt object exists
+      ListFiles ->> Minio: get_documents()
+    Minio -->> ListFiles: <<response>>
+    end
+    ListFiles -->> ApiService: <<response>>
+    ApiService -->> WellDetail.Vue: <<response>> 
+    WellDetail.Vue -->> Browser: <<response>>
+```
+
