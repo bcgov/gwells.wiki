@@ -110,3 +110,35 @@ The storage method does not need to change as its keeping buckets based on the W
     WellDetail.Vue -->> Browser: <<response>>
 ```
 
+# How Attachments are added in GWELLS
+
+```mermaid
+  sequenceDiagram
+      actor User
+      participant Browser
+      participant API
+      participant S3
+
+      User ->> Browser: Uploads file(s)
+      loop For each file uploaded
+      Browser ->> API: Request Presigned Put URL
+      API ->> API: format_object_name()
+      API -->> Browser: Returns URL based on ID/Resource/Filetype with 5min TTL 
+      Browser ->> Browser: Strips 'Authentication' Header from response
+      Browser ->> S3: Post Request  {URL and File}
+      S3 -->> Browser: Request Response [HTTP]
+      end
+      Browser -->> User: Success Message
+```
+## Key Notes:
+- GWELLS  uses Param strings to indicate wells, aquifers and other resources.
+- Attachments are stored in buckets based on **resource type** and **ID** 
+    - Resource `Wells` **->** `/WTN_`
+    - ID `83246` **->** `080000`
+- URLS are created from the API, forwarded to the browser and sent to S3
+- Users uploading files can determine if they are private. Driller data is `Always` private
+
+## Conclusion
+- The API Generates a Presigned url, the url specifies the objects key, which is its filename or unique identifier in S3
+  - Adding tagging involves changing the functionality here
+- The API responds to the user with the presigned url generated, The User then `POST`s the data to the url provided, with the file
