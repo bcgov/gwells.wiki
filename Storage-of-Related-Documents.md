@@ -142,3 +142,22 @@ The storage method does not need to change as its keeping buckets based on the W
 - The API Generates a Presigned url, the url specifies the objects key, which is its filename or unique identifier in S3
   - Adding tagging involves changing the functionality here
 - The API responds to the user with the presigned url generated, The User then `POST`s the data to the url provided, with the file
+
+
+# Proposed File Naming Structure
+```mermaid
+flowchart TD
+  A(WTNID-Tags-Date) --> B(Well Tag Number)
+  A --> E(Tags)
+  A --> D(Date obtained from upload time)
+  B  -- Result --> G(12345)
+  E -- Result --> F(Tag1 Tag2 Tag3...)
+  D -- Result --> 12312412451515141
+```
+### Data displayed as a table on 
+|  Well ID | Tags | Date| File |
+| --- | --- | --- | --- |
+| `1200` | **Well Record** | *January 1st 1970*| <u>`1200-WR-18515971514132.pdf`
+| `1200` | **Well Record** | *June 16th 2001*  | <u>`1201-WR-9014587145235.pdf`</u>
+| `1200` | **Well Record** | *September 13th, 2018* | <u>`1202-WR-31341241241241.pdf`
+
