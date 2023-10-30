@@ -64,8 +64,8 @@ sequenceDiagram
     Minio ->> S3: MINIO Calls list_objects for [public] files in bucket
     S3 -->> Minio: Return all files in format "{resource}{id}..." marked public
     alt authenticated user
-        Minio ->> S3: MINIO Calls list_objects for [private] files in bucket
-    S3 -->> Minio: Return all files in format "{resource}{id}..." marked private
+        Minio ->> Minio Server: MINIO Calls list_objects for [private] files in bucket
+    Minio Server -->> Minio: Return all files in format "{resource}{id}..." marked private
     end
     Minio -->> Controller: List of objects are iterated and formatted
     Controller -->> API Endpoint: API returns an array of objects
