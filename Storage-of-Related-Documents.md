@@ -147,7 +147,7 @@ The storage method does not need to change as its keeping buckets based on the W
 # Proposed File Naming Structure
 ```mermaid
 flowchart TD
-  A(WTNID-Labels/1-Date) --> B(Well Label Number)
+  A(WTNID-Labels-Date) --> B(Well Label Number)
   A --> E(Labels)
   A --> D(Date obtained from upload time)
   B  -- Result --> G(12345)
@@ -157,7 +157,7 @@ flowchart TD
 ### Data displayed as a table on 
 |  Well ID | Labels | Date| File |
 | --- | --- | --- | --- |
-| `1200` | **Well Record** | *January 1st 1970*| <u>`1200-WR-18515971514132.pdf`
-| `1200` | **Well Record** | *June 16th 2001*  | <u>`1201-WR-9014587145235.pdf`</u>
-| `1200` | **Well Record** | *September 13th, 2018* | <u>`1202-WR-31341241241241.pdf`
+| `1200` | **Well Record** | *January 1st 1970*| <u>`WTN 1200_Well Record_18515971514132.pdf`
+| `1200` | **Well Record** | *June 16th 2001*  | <u>`WTN 1201_Well Record_9014587145235.pdf`</u>
+| `1200` | **Well Record** | *September 13th, 2018* | <u>`WTN 1202_Well Record_31341241241241.pdf`
 
