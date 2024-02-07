@@ -2,6 +2,7 @@
 ### Getting started
 * [Working on GWELLS (full workflow from writing code to deploying to prod)](Working-on-GWELLS)
 * [Water terminologies](Water-Terminologies)
+* [Testing](Testing)
 ### Database
 * [Restore a database backup manually](Restore-a-database-backup-(manual))
 * [(Archived) Manual Syncing of DEV to TEST to PROD](Manual-Syncing-of-DEV-to-TEST-to-PROD)
