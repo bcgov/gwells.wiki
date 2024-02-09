@@ -107,9 +107,9 @@ describe('ActivitySubmissionForm.vue', () => {
 > As of February 7th, 2024
 
 
-File       |  % Stmts | % Branch |  % Funcs |  % Lines | Uncovered Line #s |
------------|----------|----------|----------|----------|-------------------|
-All Files  |    51.71 |    18.45 |    21.67 |    52.27 |                   |
+|File       |  % Stmts | % Branch |  % Funcs |  % Lines | Uncovered Line #s |
+|-----------|----------|----------|----------|----------|-------------------|
+|All Files  |    51.71 |    18.45 |    21.67 |    52.27 |                   |
 
 
 
