@@ -84,7 +84,7 @@ In this example manual parameters are defined against the OpenAPI Schema
 | type        | Parameter Type              | openapi.TYPE_NUMBER  |
 | description | Description of Parameter    | Longitude Coordinate |
 
-![Alt text](image.png)
+![image](https://github.com/bcgov/gwells/assets/62873746/e1e79c00-f186-4568-914d-0263045f393c)
 
 [*Put it all together*]
 
