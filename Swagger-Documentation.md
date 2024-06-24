@@ -8,9 +8,6 @@ Gwells automatically generates its Swagger documentation using `drf-yasg` -- `Ye
 
 By default, drf-yasg generates its documents for all existing endpoints, if you're trying to prevent an endpoint from being documented you can prevent the behaviour by adding "`auto_swagger = None`" to the class.
 
-## What Gets generated
-> Still being fleshed out
-
 ### Comments
 For generating the appropriate comments in your Swagger documents, there is two realms to go about this, consider the following two class examples
 
